@@ -9,6 +9,13 @@ original ActionScript runs in a JavaScript interpreter and the graphics are draw
 This is an unofficial conversion. It is not published or endorsed by the Swiss Air
 Force or SPHAIR.
 
+## Official online version
+
+The Swiss Air Force publishes the current course online at
+**[lernprogramm.sphair.ch](https://lernprogramm.sphair.ch/en/)** (German, French,
+Italian and English). It is newer than this conversion of the 2018 Flash version 3.0;
+use it for training whenever you can.
+
 ## Course content and copyright
 
 The course content (texts, graphics, animations, simulations, sounds, images and menu
