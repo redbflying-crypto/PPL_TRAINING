@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?><menu>    <menuitem label="  ">    	<menuitem label="Informazioni sul programma didattico SPHAIR" 							instanceName="about" />    	<menuitem label="Pagina iniziale " 								instanceName="start" />    	<menuitem label="Condizioni d'uso " 												instanceName="termsofuse" />    	<menuitem label="Menu ">	    	<menuitem label="menu «simualzioni» alfabetico "type="radio" groupName="menutype" 	instanceName="menuA" />	    	<menuitem label="menu «simualzioni» parole chiave "type="radio" groupName="menutype" 	instanceName="menuB" selected="true" />    </menuitem>    	<menuitem label="Esci da SPHAIR" 								instanceName="quit" />    </menuitem>    <menuitem label="briefings ">
+	<menuitem label="volo 1 ">
+    		<menuitem label="Rullaggio " 												enabled="false" />    		<menuitem label="2.3 Preparazione dell’aeromobile " 									instanceName="2.3" menuCall="flights" />
+   		<menuitem label="5.1 Fondamenti delle operazioni al suolo "								instanceName="5.1" menuCall="flights" />    		<menuitem label="5.2 Marcatura della via di rullaggio "		 							instanceName="5.2" menuCall="flights" />
+    		<menuitem label="5.3 Procedure per il rullaggio con un aeromobile a motore " 						instanceName="5.3" menuCall="flights" />
+    		<menuItem type ="separator" />    		<menuitem label="Checkliste" enabled="false" />    		<menuitem label="2.9 Procedure e controlli "										instanceName="2.9" menuCall="flights" />
+    		<menuItem type ="separator" />    		<menuitem label="Conoscenze del cockpit" 										enabled="false" />    		<menuitem label="1.2 Allestimento standard del Cockpit" 								instanceName="1.2" menuCall="flights" />
+    		<menuitem label="1.3 Ergonomia" 											instanceName="1.3" menuCall="flights" />
+    		<menuitem label="1.6 Procedure in situazioni anomale e d’emergenza " 							instanceName="1.6" menuCall="flights" />
+    		<menuItem type ="separator" />    		<menuitem label="Comandi " enabled="false" />   		<menuitem label="4.1 Le basi fondamentali Effetti dei comandi " 							instanceName="4.1" menuCall="flights" />    		<menuitem label="4.6 Potenza del motore "										instanceName="4.6" menuCall="flights" />
+    		<menuItem type ="separator" />    		<menuitem label="Preparazione di volo " 										enabled="false" />    		<menuitem label="3.5 Procedura di consegna / di assunzione del comando "	 					instanceName="3.5" menuCall="flights" />
+    		<menuitem label="3.6 Determinare la posizione del resto del traffico in conflitto, evitarlo " 				instanceName="3.6" menuCall="flights" />
+    		<menuitem label="12.3 Allinearsi al decollo "	 									instanceName="12.3" menuCall="flights" />
+    		<menuitem label="12.4 La corsa al decollo, Accelerazione, stacco" 							instanceName="12.4" menuCall="flights" />
+    		<menuItem type ="separator" />    		<menuitem label="Cockpit Preparation" 							instanceName="cockpitpreparation" menuCall="flights" />    	</menuitem>	<menuitem label="volo 2 ">
+    		<menuitem label="Settori di lavoro" 											enabled="false" />    		<menuitem label="- Rotta d'uscita / Rotta d'entrata" 									instanceName="routes" menuCall="flights" />    		<menuitem label="- Circuits (VAC)" 							instanceName="circuit_LSZL" menuCall="flights" />    		<menuitem label="- Settori di lavoro" 											instanceName="workingAreas" menuCall="flights" />    		<menuItem type ="separator" />    		<menuitem label="Volo orizzontale e diritto " 										enabled="false" />   		<menuitem label="6.1 Fondamenti "  											instanceName="6.1" menuCall="flights" />    		<menuitem label="6.2 Volo stazionario orizzontale a potenza motore costante "						instanceName="6.2" menuCall="flights" />
+    		<menuitem label="6.3 Volo orizzontale con diverse velocità " 								instanceName="6.3" menuCall="flights" />
+    		<menuItem type ="separator" />    		<menuitem label="Salita " enabled="false" />    		<menuitem label="7.2 Iniziare il volo in salita "			 						instanceName="7.2" menuCall="flights" />
+    		<menuitem label="7.3 Mantenimento della salita "	 								instanceName="7.3" menuCall="flights" />
+    		<menuitem label="7.4 Terminare il volo in salita Transizione al volo orizzontale "					instanceName="7.4" menuCall="flights" />
+    		<menuItem type ="separator" />    		<menuitem label="Discesa " enabled="false" />   		<menuitem label="8.2 Iniziare il volo di discesa " 									instanceName="8.2" menuCall="flights" />
+    		<menuitem label="8.3 Mantenimento della discesa " 									instanceName="8.3" menuCall="flights" />
+    		<menuitem label="8.4 Tterminare il volo in discesa Transizione al volo orizzontale " 					instanceName="8.4" menuCall="flights" />
+    		<menuItem type ="separator" />    		<menuitem label="Virate " enabled="false" />   		<menuitem label="9.1 Fondamenti della virata "  									instanceName="9.1" menuCall="flights" />    		<menuitem label="9.2 Iniziare una virata "	 									instanceName="9.2" menuCall="flights" />
+    		<menuitem label="9.3 Mantenere la virata " 										instanceName="9.3" menuCall="flights" />
+    		<menuitem label="9.4 Terminare una virata " 										instanceName="9.4" menuCall="flights" />
+    		<menuItem type ="separator" />    		<menuitem label="Amministrazione" 											enabled="false" />    		<menuitem label="- Libretto di volo" 											instanceName="logbook" menuCall="flights" />    		<menuitem label="- Annuncio di volo "											instanceName="notification" menuCall="flights" />    		<menuitem label="- Documenti interni della scuola"									enabled="false" />    	</menuitem>
+	<menuitem label="volo 3 ">
+    		<menuitem label="Controlli / CHECKS" 											enabled="false" />    		<menuitem label="   2.5 Accensione ed arresto del motore " >
+   			<menuitem label="2.5.1 Controlli prima dell’accensione del motore " 						instanceName="2.5.1" menuCall="flights" />
+    			<menuitem label="2.5.2 Foglio di lavoro => Accensione del motore " 						instanceName="2.5.2" menuCall="flights" />
+    			<menuitem label="2.5.5 Controlli dopo l’accensione "								instanceName="2.5.5" menuCall="flights" />
+	    	</menuitem>
+    		<menuitem label="   2.6 Prova motore pre-decollo - RUN-UP "								instanceName="2.6" menuCall="flights" />
+    		<menuitem label=" 12.2 Procedure e controlli prima del decollo "	 							instanceName="12.2" menuCall="flights" />
+    		<menuitem label=" 12.5 Stabilizzazione della salita iniziale " 								instanceName="12.5" menuCall="flights" />
+    		<menuitem label="   6.4 Controlli in volo di crociera "	 								instanceName="6.4" menuCall="flights" />
+    		<menuitem label=" 13.2 Avvicinamento, Velocità, Pianificazione, Controlli "	 					instanceName="13.2" menuCall="flights" />
+    		<menuitem label="2.5.6 Arrestare il motore / parcheggiare "							instanceName="2.5.6" menuCall="flights" />
+    		<menuItem type ="separator" />    		<menuitem label="Pianificazione di una missione di volo " enabled="false" />    		<menuitem label="- Spazio aereo " 											enabled="false" />    		<menuItem type ="separator" />    		<menuitem label="Assetti di volo combinati" 										enabled="false" />    		<menuitem label="- Teoria"	 											enabled="false" />    		<menuItem type ="separator" />    		<menuitem label="Radiotelefonia" 											enabled="false" />    		<menuitem label="- La prima chiamata al suolo"					 					enabled="false" />    	</menuitem>
+	<menuitem label="volo 4 ">
+    		<menuitem label="Settori di lavoro" 											enabled="false" />    		<menuitem label="- La topografia nel settore di lavoro" 								enabled="false" />    		<menuitem label="- Spazio aereo disponibile" 										enabled="false" />    		<menuItem type ="separator" />    		<menuitem label="Radiotelefonia" 											enabled="false" />   		<menuitem label="- Prima chiamata per l'avvicinamento"  								enabled="false" />    		<menuitem label="- Read back "												enabled="false" />
+    	</menuitem>
+	<menuitem label="volo 5 ">
+    		<menuitem label="Nessuna teoria per il volo 5" 										enabled="false" />    	</menuitem>
+	<menuitem label="volo 6 ">
+    		<menuitem label="Circuiti e procedure" 											enabled="false" />   		<menuitem label="13.1 Fondamenti Il circuito d’aerodromo "  								instanceName="13.1" menuCall="flights" />    		<menuitem label="13.3 Configurazione d’avvicinamento " 									instanceName="13.3" menuCall="flights" />
+    		<menuitem label="13.4 Discesa per l’atterraggio " 									instanceName="13.4" menuCall="flights" />
+    		<menuitem label="13.5 Avvicinamento finale "			 							instanceName="13.5" menuCall="flights" />
+    		<menuItem type ="separator" />    		<menuitem label="Avvicinamento mancato" 										enabled="false" />    		<menuitem label="13.8 Procedura di avvicinamento mancato "								instanceName="13.8" menuCall="flights" />
+    		<menuItem type ="separator" />    		<menuitem label="Volo lento " 												enabled="false" />    		<menuitem label="10.2 Volo lento / Volo veloce"		 								instanceName="10.2" menuCall="flights" />
+    	</menuitem>
+	<menuitem label="volo 7 ">
+    		<menuitem label="Stallo " enabled="false" />    		<menuitem label="10.3 Stacco dei filetti d’aria / Vstall" 								instanceName="10.3" menuCall="flights" />
+    		<menuitem label="10.4 Volo critico a basse velocità, Volo critico ad alte velocità "					instanceName="10.4" menuCall="flights" />
+    		<menuItem type ="separator" />    		<menuitem label="Virate molto impegnative " 										enabled="false" />   		<menuitem label="15.1 Fondamenti "  											instanceName="15.1" menuCall="flights" />    		<menuitem label="15.2 Virate strette "	 										instanceName="15.2" menuCall="flights" />
+    		<menuItem type ="separator" />    		<menuitem label="Spazio aereo " 											enabled="false" />   		<menuitem label="- Struttura dello spazio aereo "  									enabled="false" />    	</menuitem>
+	<menuitem label="volo 8 ">
+    		<menuitem label="Tecnica di pilotaggio in avvicinamento finale " 							enabled="false" />    		<menuitem label="13.6 Tecnica di pilotaggio in avvicinamento finale "							instanceName="13.6" menuCall="flights" />
+    		<menuitem label="13.7 Fase della richiamata finale e atterraggio "							instanceName="13.7" menuCall="flights" />
+    	</menuitem>
+	<menuitem label="volo 9 ">
+    		<menuitem label="Preparazione al volo di navigazione " 									enabled="false" />    		<menuitem label="18.4 Preparazione al volo di navigazione " 								instanceName="18.4" menuCall="flights" />
+    		<menuitem label="18.5 Procedura in volo di crociera "                           instanceName="18.5" menuCall="flights" />
+    	</menuitem>
+	<menuitem label="volo 10 ">
+    		<menuitem label="vedi volo 9" 												enabled="false" />    	</menuitem>
+ 	<menuitem label="volo 11 ">
+    		<menuitem label="Nessuna teoria per il volo 11" 									enabled="false" />   	</menuitem>
+    	</menuitem>
+    <menuitem label="capitoli ">
+    	<menuitem label="1. Familiarizzazione con l’aeromobile">    		<menuitem label="1.1 Basi fondamentali "  										instanceName="1.1" menuCall="chapters" />    		<menuitem label="1.2 Allestimento standard del Cockpit " 								instanceName="1.2" menuCall="chapters" />
+    		<menuitem label="1.3 Ergonomia " 											instanceName="1.3" menuCall="chapters" />
+    		<menuitem label="1.4 Organizzazione del lavoro nel Cockpit " 								instanceName="1.4" menuCall="chapters" />
+    		<menuitem label="1.5 Installazioni di sicurezza sull’aeromobile " 							instanceName="1.5" menuCall="chapters" />
+    		<menuitem label="1.6 Procedure in situazioni anomale e d’emergenza " 							instanceName="1.6" menuCall="chapters" />
+    	</menuitem>     	<menuitem label="2. Preparazione prima del volo e operazioni dopo il volo ">   		<menuitem label="2.1 Preparazione operativa del volo "  								instanceName="2.1" menuCall="chapters" />    		<menuitem label="2.2 Preparazione tecnica del volo "	 								instanceName="2.2" menuCall="chapters" />
+    		<menuitem label="2.3 Preparazione dell’aeromobile " 									instanceName="2.3" menuCall="chapters" />
+    		<menuitem label="2.4 Preparazione dell’abitacolo " 									instanceName="2.4" menuCall="chapters" />
+    		<menuitem label="2.5 Accensione ed arresto del motore " >
+   			<menuitem label="2.5.1 Controlli prima dell’accensione del motore " 						instanceName="2.5.1" menuCall="chapters" />
+    			<menuitem label="2.5.2 Foglio di lavoro => Accensione del motore " 						instanceName="2.5.2" menuCall="chapters" />
+    			<menuitem label="2.5.3 Fuoco dallo scappamento o al motore durante l’accensione del motore " 			instanceName="2.5.3" menuCall="chapters" />
+    			<menuitem label="2.5.4 Accensione del motore mediante un gruppo ausiliario esterno " 				instanceName="2.5.4" menuCall="chapters" />
+    			<menuitem label="2.5.5 Controlli dopo l’accensione "								instanceName="2.5.5" menuCall="chapters" />
+    			<menuitem label="2.5.6 Arrestare il motore / parcheggiare "							instanceName="2.5.6" menuCall="chapters" />
+    			<menuitem label="2.5.7 Foglio di lavoro => Arrestare il motore " 						enabled="false" />
+	    	</menuitem>
+    		<menuitem label="2.6 Prova motore pre-decollo - RUN-UP "								instanceName="2.6" menuCall="chapters" />
+    		<menuitem label="2.7 Conclusione del volo "										instanceName="2.7" menuCall="chapters" />
+    		<menuitem label="2.8 Parcheggio, vincolare l’aeromobile "								instanceName="2.8" menuCall="chapters" />
+    		<menuitem label="2.9 Procedure e controlli "										instanceName="2.9" menuCall="chapters" />
+    	</menuitem>     	<menuitem label="3. Volo d’ambientamento ">   		<menuitem label="3.1 Le basi Il controllo dell’assetto "  								instanceName="3.1" menuCall="chapters" />    		<menuitem label="3.2 Le designazioni degli assi, le rotazioni, l’assetto di volo "					instanceName="3.2" menuCall="chapters" />
+    		<menuitem label="3.3 Il movimento dell’aeromobile nello spazio " 							instanceName="3.3" menuCall="chapters" />
+    		<menuitem label="3.4 Particolarità sulla conduzione di un aeromobile " 							instanceName="3.4" menuCall="chapters" /> 
+    		<menuitem label="3.5 Procedura di consegna / di assunzione del comando "	 					instanceName="3.5" menuCall="chapters" />
+    		<menuitem label="3.6 Determinare la posizione del resto del traffico in conflitto, evitarlo " 				instanceName="3.6" menuCall="chapters" />
+    		<menuitem label="3.7 Controlli prima dell’inizio di ogni esercizio " 							instanceName="3.7" menuCall="chapters" />
+    		<menuitem label="3.8 Foglio di lavoro " 										enabled="false" />
+    		<menuitem label="3.9 Airmanship" 											instanceName="3.9" menuCall="chapters" />
+    		<menuitem label="3.10 Ergonomia, illusioni ottiche " 									instanceName="3.10" menuCall="chapters" />
+    		<menuitem label="3.11 Condizioni mediche aeronautiche per il servizio di volo " 					instanceName="3.11" menuCall="chapters" />
+    	</menuitem>     	<menuitem label="4. Effetti dei comandi ">   		<menuitem label="4.1 Le basi fondamentali, effetti dei comandi " 							instanceName="4.1" menuCall="chapters" />    		<menuitem label="4.2 Trimmare "				 								instanceName="4.2" menuCall="chapters" />
+    		<menuitem label="4.3 Effetti nell’azionare i comandi primari " 								instanceName="4.3" menuCall="chapters" />
+    		<menuitem label="4.4 Ipersostentatori " 										instanceName="4.4" menuCall="chapters" />
+    		<menuitem label="4.5 Aerofreni " 											instanceName="4.5" menuCall="chapters" />
+    		<menuitem label="4.6 Potenza del motore "										instanceName="4.6" menuCall="chapters" />
+    		<menuitem label="4.7 Influsso dei cambiamenti di potenza del motore "							instanceName="4.7" menuCall="chapters" />
+    		<menuitem label="4.8 Cambiamenti di configurazione ed effetti secondari sui comandi "					instanceName="4.8" menuCall="chapters" />
+    		<menuitem label="4.9 Airmanship"											instanceName="4.9" menuCall="chapters" />
+    		<menuitem label="4.10 Il regolatore della miscela "									instanceName="4.10" menuCall="chapters" />
+    		<menuitem label="4.11 Il cicchetto "											instanceName="4.11" menuCall="chapters" />
+    		<menuitem label="4.12 Aria calda al carburatore "									instanceName="4.12" menuCall="chapters" />
+    		<menuitem label="4.13 I comandi per il rullaggio "									instanceName="4.13" menuCall="chapters" />
+    	</menuitem>     	<menuitem label="5. Rullaggio ">   		<menuitem label="5.1 Fondamenti delle operazioni al suolo "								instanceName="5.1" menuCall="chapters" />    		<menuitem label="5.2 Marcatura della via di rullaggio "		 							instanceName="5.2" menuCall="chapters" />
+    		    		<menuitem label="5.3 Procedure per il rullaggio con un aeromobile a motore " 						instanceName="5.3" menuCall="chapters" />
+    		    		<menuitem label="5.4 Airmanship" 											instanceName="5.4" menuCall="chapters" />
+    		    		<menuitem label="5.5 Procedure speciali al rullaggio " 									instanceName="5.5" menuCall="chapters" />
+    		    		<menuitem label="5.6 Situazioni anomale al rullaggio "									instanceName="5.6" menuCall="chapters" />
+    	    		<menuitem label="5.7 Marshalling Signals  "												instanceName="5.7" menuCall="chapters" />
+    	    		</menuitem>     	<menuitem label="6. Volo orizzontale e diritto ">   		<menuitem label="6.1 Fondamenti "  											instanceName="6.1" menuCall="chapters" />    		<menuitem label="6.2 Volo stazionario orizzontale a potenza motore costante "						instanceName="6.2" menuCall="chapters" />
+    		    		<menuitem label="6.3 Volo orizzontale con diverse velocità " 								instanceName="6.3" menuCall="chapters" />
+    		    		<menuitem label="6.4 Controlli in volo di crociera "	 								instanceName="6.4" menuCall="chapters" />
+    	    		</menuitem>     	<menuitem label="7. Salita ">   		<menuitem label="7.1 Fondamenti "  											instanceName="7.1" menuCall="chapters" />    		<menuitem label="7.2 Iniziare il volo in salita "			 						instanceName="7.2" menuCall="chapters" />
+    		<menuitem label="7.3 Mantenimento della salita "	 								instanceName="7.3" menuCall="chapters" />
+    		<menuitem label="7.4 Terminare il volo in salita Transizione al volo orizzontale "					instanceName="7.4" menuCall="chapters" />
+    	</menuitem>     	<menuitem label="8. Discesa ">   		<menuitem label="8.1 Fondamenti " 											instanceName="8.1" menuCall="chapters" />    		<menuitem label="8.2 Iniziare il volo di discesa " 									instanceName="8.2" menuCall="chapters" />
+    		<menuitem label="8.3 Mantenimento della discesa " 									instanceName="8.3" menuCall="chapters" />
+    		<menuitem label="8.4 Tterminare il volo in discesa Transizione al volo orizzontale " 					instanceName="8.4" menuCall="chapters" />
+    		<menuitem label="8.5 Il volo planato " 											instanceName="8.5" menuCall="chapters" />
+    	</menuitem>     	<menuitem label="9. Virate ">   		<menuitem label="9.1 Fondamenti della virata "  									instanceName="9.1" menuCall="chapters" />    		<menuitem label="9.2 Iniziare una virata "	 									instanceName="9.2" menuCall="chapters" />
+    		<menuitem label="9.3 Mantenere la virata " 										instanceName="9.3" menuCall="chapters" />
+    		<menuitem label="9.4 Terminare una virata " 										instanceName="9.4" menuCall="chapters" />
+    		<menuitem label="9.5 Virate in salita " 										instanceName="9.5" menuCall="chapters" />
+    		<menuitem label="9.6 AIRMANSHIP " 											instanceName="9.6" menuCall="chapters" />
+    	</menuitem>     	<menuitem label="10. Volo lento / Stallo ">   		<menuitem label="10.1 Fondamenti Valori limite "	  								instanceName="10.1" menuCall="chapters" />    		<menuitem label="10.2 Volo lento / Volo veloce"		 								instanceName="10.2" menuCall="chapters" />
+    		<menuitem label="10.3 Stacco dei filetti d’aria / Vstall" 								instanceName="10.3" menuCall="chapters" />
+    		<menuitem label="10.4 Volo critico a basse velocità, Volo critico ad alte velocità "					instanceName="10.4" menuCall="chapters" />
+    		<menuitem label="10.5 AIRMANSHIP " 													instanceName="10.5" menuCall="chapters" />
+    	</menuitem>     	<menuitem label="11. Situazioni anomale ">
+   		<menuitem label="11.1 Fondamenti "	  										instanceName="11.1" menuCall="chapters" />    		<menuitem label="11.2 Procedure per le situazioni anomale / ABNORMAL SITUATIONS "					instanceName="11.2" menuCall="chapters" />
+    		<menuitem label="11.3 Procedure in emergenza / EMERGENCIES " 								instanceName="11.3" menuCall="chapters" />
+    		<menuitem label="11.4 Foglio di lavoro " 										enabled="false" />
+    		<menuitem label="11.5 Evacuazione d’emergenza dell’aeromobile /  EMERGENCY EVACUATION " 				instanceName="11.5" menuCall="chapters" />
+    		<menuitem label="11.6 AIRMANSHIP " 											instanceName="11.6" menuCall="chapters" />
+    	</menuitem>      	<menuitem label="12. Decollo e salita fino al sottovento ">   		<menuitem label="12.1 Fondamenti "		  									instanceName="12.1" menuCall="chapters" />    		<menuitem label="12.2 Procedure e controlli prima del decollo "	 							instanceName="12.2" menuCall="chapters" />
+    		<menuitem label="12.3 Allinearsi al decollo "	 									instanceName="12.3" menuCall="chapters" />
+    		<menuitem label="12.4 La corsa al decollo, Accelerazione, stacco" 							instanceName="12.4" menuCall="chapters" />
+    		<menuitem label="12.5 Stabilizzazione della salita iniziale " 								instanceName="12.5" menuCall="chapters" />
+    		<menuitem label="12.6 Decollo con vento laterale "									instanceName="12.6" menuCall="chapters" />
+    		<menuitem label="12.7 Procedure speciali "										instanceName="12.7" menuCall="chapters" />
+    		<menuitem label="12.8 Situazioni anomale ed emergenze al decollo "							instanceName="12.8" menuCall="chapters" />
+    		<menuitem label="12.9 AIRMANSHIP "											instanceName="12.9" menuCall="chapters" />
+    	</menuitem>     	<menuitem label="13. Circuito, avvicinamento, atterraggio ">   		<menuitem label="13.1 Fondamenti Il circuito d’aerodromo "  								instanceName="13.1" menuCall="chapters" />    		<menuitem label="13.2 Avvicinamento, Velocità, Pianificazione, Controlli "	 					instanceName="13.2" menuCall="chapters" />
+    		<menuitem label="13.3 Configurazione d’avvicinamento " 									instanceName="13.3" menuCall="chapters" />
+    		<menuitem label="13.4 Discesa per l’atterraggio " 									instanceName="13.4" menuCall="chapters" />
+    		<menuitem label="13.5 Avvicinamento finale "			 							instanceName="13.5" menuCall="chapters" />
+    		<menuitem label="13.6 Tecnica di pilotaggio in avvicinamento finale "							instanceName="13.6" menuCall="chapters" />
+    		<menuitem label="13.7 Fase della richiamata finale e atterraggio "							instanceName="13.7" menuCall="chapters" />
+    		<menuitem label="13.8 Procedura di avvicinamento mancato "								instanceName="13.8" menuCall="chapters" />
+    		<menuitem label="13.9 Avvicinamenti con vento di traverso e atterraggio "						instanceName="13.9" menuCall="chapters" />
+    		<menuitem label="13.10 Avvicinamento ed atterraggio con ipersostentatori a 0° "						instanceName="13.10" menuCall="chapters" />
+    		<menuitem label="13.11 Circuiti alti e bassi "										instanceName="13.11" menuCall="chapters" />
+    		<menuitem label="13.12 AIRMANSHIP "											instanceName="13.12" menuCall="chapters" />
+    	</menuitem>     	<menuitem label="14. Primo volo solo ">
+   		<menuitem label="14.1 La preparazione "  										instanceName="14.1" menuCall="chapters" />
+    		<menuitem label="14.2 TEST di conoscenza prima del primo volo solo "	 						enabled="false" />
+    		<menuitem label="14.3 Foglio di lavoro "										enabled="false" />
+    	</menuitem>
+     	<menuitem label="15. Virate molto impegnative ">   		<menuitem label="15.1 Fondamenti "  											instanceName="15.1" menuCall="chapters" />    		<menuitem label="15.2 Virate strette "	 										instanceName="15.2" menuCall="chapters" />
+    		<menuitem label="15.3 Diverse inclinazioni in virata "									instanceName="15.3" menuCall="chapters" />
+    		<menuitem label="15.4 AIRMANSHIP "                                                      instanceName="15.4" menuCall="chapters" />
+    	</menuitem>     	<menuitem label="16. Atterraggio forzato senza motore ">
+    		<menuitem label="16.1 Fondamenti "                                             instanceName="16.1" menuCall="chapters" />
+    		<menuitem label="16.2 Avvicinamenti senza potenza del motore "                                     instanceName="16.2" menuCall="chapters" />
+    		<menuitem label="16.3 Discesa per l’atterraggio d’emergenza "                         instanceName="16.3" menuCall="chapters" />
+    		<menuitem label="16.4 Scelta del luogo per l’atterraggio d’emergenza "                  instanceName="16.4" menuCall="chapters" />
+    		<menuitem label="16.5 Atterraggio d’emergenza: avvicinamento e atterraggio "                    instanceName="16.5" menuCall="chapters" />
+    		<menuitem label="16.6 Procedure e provvedimenti dopo l’atterraggio d’emergenza "            instanceName="16.6" menuCall="chapters" />
+    		<menuitem label="16.7 AIRMANSHIP "                                                  instanceName="16.7" menuCall="chapters" />
+    	</menuitem>
+     	<menuitem label="17. Atterraggio precauzionale ">
+    		<menuitem label="17.1 Fondamenti "                                                          instanceName="17.1" menuCall="chapters" />
+    		<menuitem label="17.2 La preparazione per un avvicinamento e l’atterraggio "                instanceName="17.2" menuCall="chapters" />
+    		<menuitem label="17.3 Avvicinamento ed atterraggio "                                        instanceName="17.3" menuCall="chapters" />
+    		<menuitem label="17.4 Riassunto "                                                           instanceName="17.4" menuCall="chapters" />
+    		<menuitem label="17.5 AIRMANSHIP "                                                          instanceName="17.5" menuCall="chapters" />
+    	</menuitem>
+     	<menuitem label="18. Navigazione ">   		<menuitem label="18.1 Navigazione: Fondamenti "  									instanceName="18.1" menuCall="chapters" />
+    		<menuitem label="18.2 Elementi della AIR NAVIGATION"	 						instanceName="18.2" menuCall="chapters" />
+    		<menuitem label="18.3 Procedure di navigazione "	 							instanceName="18.3" menuCall="chapters" />
+    		<menuitem label="18.4 Preparazione al volo di navigazione " 					instanceName="18.4" menuCall="chapters" />
+    		<menuitem label="18.5 Procedura in volo di crociera "                           instanceName="18.5" menuCall="chapters" />
+    		<menuitem label="18.6 AIRMANSHIP "                                                  instanceName="18.6" menuCall="chapters" />
+    		<menuitem label="18.7 Situazioni d’emergenza in crociera "                  instanceName="18.7" menuCall="chapters" />
+     	</menuitem>
+     	<menuitem label="19. Introduzione al volo strumentale ">
+            <menuitem label="19.1 L’interpretazione dell’assetto di volo con l’ausilio dell’orizzonte "        instanceName="19.1" menuCall="chapters" />
+            <menuitem label="19.2 Volo strumentale (in VMC) "                                instanceName="19.2" menuCall="chapters" />
+            <menuitem label="19.3 Simbologia e interpretazione delle indicazioni "                 instanceName="19.3" menuCall="chapters" />
+            <menuitem label="19.4 Lettura, scandire / SCANNING "                                instanceName="19.4" menuCall="chapters" />
+            <menuitem label="19.5 Raggruppamento degli strumenti di volo "                         instanceName="19.5" menuCall="chapters" />
+            <menuitem label="19.6 Contollo sequenziale / LOOPS "                                  instanceName="19.6" menuCall="chapters" />
+            <menuitem label="19.7 Cambiamenti d’assetto "                                      instanceName="19.7" menuCall="chapters" />
+    	</menuitem>
+    	</menuitem>
+    <menuitem label="simulazioni A-G">   		<menuitem label="Accellerazione laterale durante le virate "  								instanceName="turnForces_G_Load" />
+   		<menuitem label="Accensione"  												instanceName="magnetos" />  		<menuitem label="Assi"		  											instanceName="axis" />   		<menuitem label="Adverse Yaw (1)"  											instanceName="adverseYaw" />   		<menuitem label="Adverse Yaw (2)"  											instanceName="adverseYaw_2" />   		<menuitem label="Airspeed Indicator"											instanceName="IASvsTAS" />   		<menuitem label="Altimetro"  												instanceName="altimeter" />   		<menuitem label="Altitudine densità "  											instanceName="densityAltitude" />   		<menuitem label="Angolo d'incidenza "  											instanceName="aoa" />   		<menuitem label="Assetto di volo "	  										instanceName="aoa" />   		<menuitem label="Assetto di volo e velocità "  										instanceName="attitudeVsSpeed" />  		<menuitem label="Assi dell’aeromobile "	  										instanceName="axis" />   		<menuitem label="ATIS"		  											instanceName="ATIS_LSZL" />   		<menuitem label="Attitude Indicator"  											instanceName="attitudeIndicator" />   		<menuitem label="Avionics"  												instanceName="avionics" />   		<menuitem label="Avvicinamento finale"  										instanceName="finalApproachView" />   		<menuitem label="Beccheggio"  												instanceName="pitch" />   		<menuitem label="Carburatore"  												instanceName="carburettor" />   		<menuitem label="Carburetor Heating"  											instanceName="carbHeater" />  		<menuitem label="Carburetor Ice Detection"  										instanceName="carbIceDetection" />   		<menuitem label="Climb Symmetry"  											instanceName="climbSymmetry" />   		<menuitem label="Com/Nav"  												instanceName="commNav" />   		<menuitem label="Componente di vento "  										instanceName="windComponents" />   		<menuitem label="Correzioni in avvicinamento finale "  									instanceName="finalPitchPower" />   		<menuitem label="Density Altitude "  						instanceName="densityAltitude" />   		<menuitem label="Directional Gyro"  											instanceName="directionalGyro" />  		<menuitem label="Engine Data Monitoring EDM-700 "  									instanceName="edm700" />   		<menuitem label="Engine Instruments"		  									instanceName="engineInstruments" />   		<menuitem label="Forze durante le virate"  										instanceName="turnForces" />
+   		   		<menuitem label="Ghiaccio al carburatore"  										instanceName="carbIceRisk" />   		<menuitem label="Girodirezionale " 	 										instanceName="directionalGyro" />   		<menuitem label="Gyro Suction"  											instanceName="suction" />     	</menuitem>    <menuitem label="simulazioni H-R">   		<menuitem label="Immagine della pista "  										instanceName="finalApproachView" />  		<menuitem label="Imbardata "  												instanceName="yaw" />   		<menuitem label="Imbardata inversa (1) "  										instanceName="adverseYaw" />   		<menuitem label="Imbardata inversa (2) "  										instanceName="adverseYaw_2" />   		<menuitem label="Indicatore di assetto "  										instanceName="attitudeIndicator" />   		<menuitem label="Indicatore di velocità "  										instanceName="IASvsTAS" />   		<menuitem label="Indicatore di velocità verticale"									instanceName="vsi" />   		<menuitem label="Indicatore di virata "  										instanceName="slipIndicator" />    		<menuitem label="«Level off» dal volo di salita"  									instanceName="levelOff" />   		<menuitem label="«Level off» dal volo di discesa"  									instanceName="levelOffFromDescent" />    		<menuitem label="Libretto di volo " 											instanceName="logbook" />   		<menuitem label="Limiti di velocità "  											instanceName="speedLimits" />   		<menuitem label="Lubrificazione "  											instanceName="lubrification" />   		<menuitem label="Magnetos"  												instanceName="magnetos" />   		<menuitem label="Mass & Balance C172 "  					instanceName="massAndBalance_C172" />
+   		   		<menuitem label="Mass & Balance P28A-161 "  					instanceName="massAndBalance_P28A" />   		<menuitem label="Mixture Setting "  											instanceName="mixtureSetting" />  		<menuitem label="Motore a quattro tempi "										instanceName="piston" />   		<menuitem label="Navigation Flight Plan / NFP "  									instanceName="cfp" />   		<menuitem label="Orizzonte apparente (montagna)"  										instanceName="apparentHorizon" />
+   		   		<menuitem label="Orizzonte apparente (mare)"  										instanceName="apparentHorizon_sea" />
+   		   		<menuitem label="Parallassi durante la virata "  									instanceName="turnParallaxe" />     		<menuitem label="Performance P28A ">
+	    		     		<menuitem label="Stall Speed " 						instanceName="p28a_stallSpeedGraph" />
+	    		     		<menuitem label="Flaps Up Takeoff Ground Roll Distance " 		instanceName="p28a_takeoffPerformance" />
+	    		     		<menuitem label="Cruise Performance (RPM)"                      instanceName="p28a_cruiseRPM" />
+	    		     		<menuitem label="Cruise Performance (TAS)"                      instanceName="p28a_cruisePerformance" />
+    		     		</menuitem>  		<menuitem label="Piano di volo di navigazione / NFP "  									instanceName="cfp" />   		<menuitem label="Pitch"  												instanceName="pitch" />   		<menuitem label="Pitch / Power Prophylaxis"  										instanceName="pitchpower" />   		<menuitem label="Pressure Altitude "  						instanceName="pressureAltitude" />    		<menuitem label="Primer "  												instanceName="primer" />  		<menuitem label="Radiotrasmettitore "  											instanceName="commNav" />   		<menuitem label="Raggio di virata"  											instanceName="turnRadius" />  		<menuitem label="Riscaldamento al carburatore "  									instanceName="carbHeater" />   		<menuitem label="Rollio "  												instanceName="roll" />    	</menuitem>    <menuitem label="simulazioni S-Z">   		<menuitem label="Scanning"  												instanceName="scanning" />   		<menuitem label="Slip Indicator"  											instanceName="slipIndicator" />   		<menuitem label="Stall, (AoA e Flaps)"  										instanceName="stallFlapsAoA" />   		<menuitem label="Start Descent"  											instanceName="startDescent" />   		<menuitem label="Salita"  												instanceName="attitudeVsSpeed" />   		<menuitem label="Superfici di comando"	  										instanceName="axis" />   		<menuitem label="Strumenti di controllo del motore "  									instanceName="engineInstruments" />  		<menuitem label="Suction"  												instanceName="suction" />   		<menuitem label="Transizione nel volo di discesa "  									instanceName="entryIntoDescent" />  		<menuitem label="Transizione nel volo di salita"  									instanceName="entryIntoClimb" />   		<menuitem label="Transponder Mode S "  						instanceName="modeSXPDR" />   		<menuitem label="Trim "  														instanceName="trim" />   		<menuitem label="Turn and Slip Indicator"  										instanceName="slipIndicator" />   		<menuitem label="Valori limite nel volo di discesa"  									instanceName="descentLimits" />   		<menuitem label="Vacuum System"  											instanceName="suction" />    		<menuitem label="Vertical Speed Indicator"										instanceName="vsi" />   		<menuitem label="Yaw"  													instanceName="yaw" />   		<menuitem label="Zona immobile "  											instanceName="immobileZone" />    	</menuitem>   <menuitem label="lingua ">    	<menuitem label="tedesco " type="radio" groupName="language" 				instanceName="german" />    	<menuitem label="francese " type="radio" groupName="language" 				instanceName="french" />    	<menuitem label="italiano " type="radio" groupName="language" 				instanceName="italian" selected="true" />    	</menuitem>    <menuitem label="aeroplano ">    	<menuitem label="Aero AT-3 "type="radio" groupName="airplane" 				instanceName="at3" />    	<menuitem label="AS202 "type="radio" groupName="airplane" 				instanceName="as202" />    	<menuitem label="C172 "type="radio" groupName="airplane" 				instanceName="c172" />    	<menuitem label="DR40 " type="radio" groupName="airplane" 				instanceName="dr40" />    	<menuitem label="P28A Warrior" type="radio" groupName="airplane" 			instanceName="p28a" selected="true" />    	<menuitem label="P28A Cadet TDI" type="radio" groupName="airplane" 			instanceName="p28c" />    	<menuitem label="P28A Warrior TDI" type="radio" groupName="airplane" 			instanceName="p28w" />    	<menuitem label="Remos GX" type="radio" groupName="airplane" 			instanceName="remos" />
+    	</menuitem>   <menuitem label="Presentazione ">    	<menuitem label="mostrare tutti lucidi " type="radio" groupName="tool" 						instanceName="allSlides" selected="true" />    	<menuitem label="scegliere lucidi " type="radio" groupName="tool" 						instanceName="ToolAus"  />    	<menuitem label="mostrare lucidi scelti "type="radio" groupName="tool" 						instanceName="ToolEin"  />    	<menuitem type="separator" /> 
+	<menuitem label="hide step counter " type="radio" groupName="steps" 					instanceName="stepsOff" selected="true"  />    	<menuitem label="show step counter "type="radio" groupName="steps" 					instanceName="stepsOn" />    	</menuitem>    	<menuitem label="aiuto ">    	<menuitem label="aiuto SPHAIR" instanceName="help" />    </menuitem>    </menuitem></menu>

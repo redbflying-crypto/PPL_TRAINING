@@ -1,0 +1,2 @@
+# Store every file byte for byte (start.cmd keeps CRLF, start.sh keeps LF).
+* -text

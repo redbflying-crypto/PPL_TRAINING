@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>swf2html5 player</title>
+<link rel="stylesheet" href="swf2html5/runtime/player.css">
+</head>
+<body>
+<div id="stage" class="swf2html5-stage"></div>
+<script>
+if (location.protocol === "file:") document.getElementById("stage").innerHTML = "<div class=\"swf2html5-message\"><h1>Start this page through a web server</h1>\n<p>Browsers block this page's scripts when <code>index.html</code> is opened directly from disk, so nothing can play here.</p>\n<p>In this folder, double-click <b>start.cmd</b> (Windows), or run <code>sh start.sh</code> (macOS, Linux).\nIt starts a small web server on this computer and opens the page in your browser.</p></div>";
+</script>
+<script type="module">
+import { Player } from "./swf2html5/runtime/player.mjs";
+const params = new URLSearchParams(location.search);
+const movie = params.get("movie") || "SPHAIR";
+const player = new Player(document.getElementById("stage"), { debug: params.has("debug") });
+window.player = player;
+// FlashVars: every query parameter except movie/debug becomes a root variable (e.g. ?lang=en).
+const flashVars = [...params].filter(([k]) => k !== "movie" && k !== "debug");
+player.load(movie.endsWith(".movie.json") ? movie : movie + ".movie.json", { flashVars: Object.fromEntries(flashVars) }).catch((e) => { console.error(e); document.getElementById("stage").textContent = "Failed to load " + movie + ": " + e.message; });
+</script>
+</body>
+</html>
